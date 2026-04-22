@@ -49,7 +49,7 @@ This system is ideal for:
 ### 1️⃣ Clone or Download Project
 
 ```bash
-git clone https://github.com/your-repo/gst-billing-system.git
+git clone https://github.com/your-repo/gst-billing-system-main.git
 ```
 
 ### 2️⃣ Import into IDE
@@ -168,8 +168,8 @@ Visit:
 ## 📧 Support
 
 For demo setup or project queries:
-📩 **Email:** [shindeghanasham0@gmail.com](mailto:shindeghanasham0@gmail.com)
-📞 **Phone:** +91-9359759836
+📩 **Email:** [yadavatesaurabh@gmail.com](mailto:yadavatesaurabh@gmail.com)
+📞 **Phone:** +91-9552665862
 
 ---
 
